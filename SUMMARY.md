@@ -1,0 +1,53 @@
+# Firmware Analysis Reports
+
+[← Back to README](https://github.com/stvhay/glinet-comet-reverse-gpl) · [GPL Compliance Analysis →](../GPL-COMPLIANCE-ANALYSIS)
+
+---
+
+These reports document what we found by extracting and analyzing the GL.iNet Comet firmware.
+
+**Firmware:** glkvm-RM1-1.7.2-1128-1764344791.img
+**Platform:** Rockchip RV1126, Linux 4.19.111, Buildroot 2018.02-rc3
+
+## Key Components
+
+| Component | Version | License | Details |
+|-----------|---------|---------|---------|
+| Linux Kernel | 4.19.111 | GPL-2.0 | [kernel-version.md](kernel-version) |
+| U-Boot | 2017.09 | GPL-2.0+ | [uboot-version.md](uboot-version) |
+| BusyBox | 1.27.2 | GPL-2.0 | [gpl-binaries.md](gpl-binaries) |
+
+## License Analysis
+
+- [Automated License Detection](licenses) — Licenses identified in binaries and metadata
+- [GPL Binaries](gpl-binaries) — BusyBox, coreutils, and other GPL-licensed tools
+- [License Files](license-files) — License and copyright files found in filesystem
+
+## System Components
+
+- [Kernel Version](kernel-version) — Linux kernel version from module vermagic
+- [Kernel Modules](kernel-modules) — Loadable kernel modules (.ko files)
+- [U-Boot Version](uboot-version) — Bootloader version and build info
+- [Shared Libraries](packages) — System libraries (.so files)
+- [Build Info](build-info) — OS release and build configuration
+
+## Device Internals
+
+- [Boot Process](boot-process) — Boot chain, partitions, FIT images
+- [Device Trees](device-trees) — Hardware configuration from DTBs
+- [Network Services](network-services) — Running services and attack surface
+- [Proprietary Blobs](proprietary-blobs) — Rockchip closed-source libraries
+- [Flashing Methods](flashing-methods) — How to flash custom firmware
+
+## Firmware Structure
+
+- [Binwalk Scan](binwalk-scan) — Firmware layout and embedded files
+
+## Reference Documentation
+
+Background information (not specific to this firmware):
+
+- [Rockchip Boot Chain](reference-rockchip-boot-chain)
+- [Rockchip Secure Boot](reference-rockchip-secure-boot)
+- [Rockchip License Info](reference-rockchip-license-info)
+- [GPL Compliance Requirements](reference-gpl-compliance)
