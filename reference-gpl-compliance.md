@@ -1,6 +1,6 @@
 # GPL Compliance Reference
 
-[← Analysis Reports](../analysis/SUMMARY)
+[← Analysis Reports](SUMMARY)
 
 ---
 

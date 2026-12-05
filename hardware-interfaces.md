@@ -38,7 +38,7 @@ nix develop --command uv run python3 scripts/hardware/analyze_boot_log.py \
   output/boot.log --write
 ```
 
-[analyze_boot_log.py](../../scripts/hardware/analyze_boot_log.py) extracts:
+[analyze_boot_log.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/hardware/analyze_boot_log.py) extracts:
 - U-Boot version banner and boot mode (`normal`, `recovery`, etc.)
 - FIT load addresses (`Kernel`, `FDT`, `Ramdisk`, `OP-TEE`)
 - Linux version banner, `Kernel command line:`, and `OF: fdt: Machine model`

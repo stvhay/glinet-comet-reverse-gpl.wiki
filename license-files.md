@@ -1,5 +1,9 @@
 # License Files
 
+[← Analysis Reports](SUMMARY)
+
+---
+
 License files found in the root filesystem:
 
 ```

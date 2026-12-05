@@ -36,4 +36,4 @@ The Linux kernel is licensed under GPL-2.0. GL.iNet must provide:
 ## See Also
 
 - [Kernel Modules](kernel-modules)
-- [GPL Compliance Analysis](../GPL-COMPLIANCE-ANALYSIS)
+- [GPL Compliance Analysis](GPL-COMPLIANCE-ANALYSIS)

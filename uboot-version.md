@@ -37,4 +37,4 @@ U-Boot is licensed under GPL-2.0+. GL.iNet must provide:
 ## See Also
 
 - [Boot Process](boot-process)
-- [GPL Compliance Analysis](../GPL-COMPLIANCE-ANALYSIS)
+- [GPL Compliance Analysis](GPL-COMPLIANCE-ANALYSIS)

@@ -8,9 +8,9 @@ Binary format analysis of the Rockchip `RKFW`/`RKAF` update image container, emb
 
 **Firmware:** `glkvm-RM1-1.7.2-1128-1764344791.img` <!-- cite: results/rkfw.toml#firmware_file -->
 **Sources:**
-- [scripts/analyze_rkfw.py](../../scripts/analyze_rkfw.py) → [results/rkfw.toml](../../results/rkfw.toml)
-- [results/secure_boot.toml](../../results/secure_boot.toml)
-- [results/config_reconstruction.toml](../../results/config_reconstruction.toml)
+- [scripts/analyze_rkfw.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/analyze_rkfw.py) → [results/rkfw.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/rkfw.toml)
+- [results/secure_boot.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/secure_boot.toml)
+- [results/config_reconstruction.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/config_reconstruction.toml)
 
 ---
 

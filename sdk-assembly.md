@@ -8,9 +8,9 @@ Reproducible mapping of GL.iNet Comet (GL-RM1) shipped firmware artifacts to pub
 
 **Firmware:** `glkvm-RM1-1.7.2-1128-1764344791.img` <!-- cite: results/binwalk.toml#firmware_file -->
 **Sources:**
-- [scripts/reconstruct_build_config.py](../../scripts/reconstruct_build_config.py) → [results/config_reconstruction.toml](../../results/config_reconstruction.toml)
-- [scripts/setup_sdk.sh](../../scripts/setup_sdk.sh)
-- [scripts/build_firmware.sh](../../scripts/build_firmware.sh)
+- [scripts/reconstruct_build_config.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/reconstruct_build_config.py) → [results/config_reconstruction.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/config_reconstruction.toml)
+- [scripts/setup_sdk.sh](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/setup_sdk.sh)
+- [scripts/build_firmware.sh](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/build_firmware.sh)
 
 ---
 
@@ -74,10 +74,10 @@ Each discrepancy between GL.iNet's published repositories and the shipped firmwa
 
 | Component | Gap | Status | Clean-Room / DIY Workaround |
 |-----------|-----|--------|-----------------------------|
-| `kernel` | `lt6911c` | Missing from `gl-inet/kernel-4.19` | [diy/kernel/drivers/media/i2c/lt6911c.c](../../diy/kernel/drivers/media/i2c/lt6911c.c) <!-- cite: results/config_reconstruction.toml#gaps --> |
-| `kernel` | `gl_hw_info` | Missing from `gl-inet/kernel-4.19` | [diy/kernel/drivers/misc/gl_hw_info.c](../../diy/kernel/drivers/misc/gl_hw_info.c) <!-- cite: results/config_reconstruction.toml#gaps --> |
-| `kernel` | `rv1126-gl-rm1.dts` parity | Upstream DTS drifts from shipped DTB | [diy/kernel/rv1126-gl-rm1-v1.7.2-parity.dtsi](../../diy/kernel/rv1126-gl-rm1-v1.7.2-parity.dtsi) <!-- cite: results/config_reconstruction.toml#gaps --> |
-| `buildroot` | `ustreamer` RV1126 backend | Missing from `gl-inet/buildroot-2018` | [docs/analysis/ustreamer-rv1126-spec.md](ustreamer-rv1126-spec) <!-- cite: results/config_reconstruction.toml#gaps --> |
+| `kernel` | `lt6911c` | Missing from `gl-inet/kernel-4.19` | [diy/kernel/drivers/media/i2c/lt6911c.c](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/diy/kernel/drivers/media/i2c/lt6911c.c) <!-- cite: results/config_reconstruction.toml#gaps --> |
+| `kernel` | `gl_hw_info` | Missing from `gl-inet/kernel-4.19` | [diy/kernel/drivers/misc/gl_hw_info.c](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/diy/kernel/drivers/misc/gl_hw_info.c) <!-- cite: results/config_reconstruction.toml#gaps --> |
+| `kernel` | `rv1126-gl-rm1.dts` parity | Upstream DTS drifts from shipped DTB | [diy/kernel/rv1126-gl-rm1-v1.7.2-parity.dtsi](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/diy/kernel/rv1126-gl-rm1-v1.7.2-parity.dtsi) <!-- cite: results/config_reconstruction.toml#gaps --> |
+| `buildroot` | `ustreamer` RV1126 backend | Missing from `gl-inet/buildroot-2018` | [docs/diy/ustreamer-rv1126-spec.md](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/diy/ustreamer-rv1126-spec.md) <!-- cite: results/config_reconstruction.toml#gaps --> |
 | `buildroot` | `ffmpeg` RKMPP enablement | Disabled in published RM1 defconfig | Enable `BR2_PACKAGE_FFMPEG` + RKMPP/RGA in reconstructed defconfig <!-- cite: results/config_reconstruction.toml#gaps --> |
 | `uboot` | `pepe2k/u-boot_mod` `httpd` recovery | Custom recovery server in shipped U-Boot | Use Rockchip RV1126 U-Boot 2017.09 + optional `httpd` recovery patch <!-- cite: results/config_reconstruction.toml#gaps --> |
 

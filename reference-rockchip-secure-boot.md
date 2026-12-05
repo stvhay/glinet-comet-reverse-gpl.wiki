@@ -1,6 +1,6 @@
 # Rockchip RV1126 Secure Boot Architecture
 
-[← Analysis Reports](../analysis/SUMMARY)
+[← Analysis Reports](SUMMARY)
 
 ---
 

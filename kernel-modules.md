@@ -23,4 +23,4 @@ The bcmdhd module is a Broadcom/Cypress WiFi driver licensed under GPL-2.0. GL.i
 ## See Also
 
 - [Kernel Version](kernel-version)
-- [GPL Compliance Analysis](../GPL-COMPLIANCE-ANALYSIS)
+- [GPL Compliance Analysis](GPL-COMPLIANCE-ANALYSIS)

@@ -1,6 +1,6 @@
 # Rockchip RV1126 Boot Chain
 
-[← Analysis Reports](../analysis/SUMMARY)
+[← Analysis Reports](SUMMARY)
 
 ---
 

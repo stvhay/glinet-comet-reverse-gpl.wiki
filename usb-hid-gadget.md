@@ -7,7 +7,7 @@
 Static analysis of the GL.iNet Comet (GL-RM1) USB OTG composite gadget configuration, HID report descriptors, and keyboard layout support.
 
 **Firmware:** `glkvm-RM1-1.7.2-1128-1764344791.img` <!-- cite: results/binwalk.toml#firmware_file -->
-**Source:** [scripts/analyze_usb_hid.py](../../scripts/analyze_usb_hid.py) → [results/usb_hid.toml](../../results/usb_hid.toml)
+**Source:** [scripts/analyze_usb_hid.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/analyze_usb_hid.py) → [results/usb_hid.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/usb_hid.toml)
 
 ---
 

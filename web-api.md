@@ -7,7 +7,7 @@
 Static architectural documentation of the GL.iNet Comet (GL-RM1) KVMD HTTP API, WebSocket events, nginx reverse-proxy routing, and authentication layer, extracted from shipped Python bytecode and nginx configuration files.
 
 **Firmware:** `glkvm-RM1-1.7.2-1128-1764344791.img` <!-- cite: results/binwalk.toml#firmware_file -->
-**Source:** [scripts/analyze_web_api.py](../../scripts/analyze_web_api.py) → [results/web_api.toml](../../results/web_api.toml)
+**Source:** [scripts/analyze_web_api.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/analyze_web_api.py) → [results/web_api.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/web_api.toml)
 
 ---
 

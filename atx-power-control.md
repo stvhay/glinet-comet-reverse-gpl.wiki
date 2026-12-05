@@ -7,7 +7,7 @@
 Static analysis of how the GL.iNet Comet (GL-RM1) controls target host ATX power and reset lines, plus its companion BLE Fingerbot dongle integration.
 
 **Firmware:** `glkvm-RM1-1.7.2-1128-1764344791.img` <!-- cite: results/binwalk.toml#firmware_file -->
-**Source:** [scripts/analyze_atx_control.py](../../scripts/analyze_atx_control.py) → [results/atx_control.toml](../../results/atx_control.toml)
+**Source:** [scripts/analyze_atx_control.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/analyze_atx_control.py) → [results/atx_control.toml](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/results/atx_control.toml)
 
 ---
 

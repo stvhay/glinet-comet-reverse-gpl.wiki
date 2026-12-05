@@ -1,6 +1,6 @@
 # Rockchip Component Licensing
 
-[← Analysis Reports](../analysis/SUMMARY)
+[← Analysis Reports](SUMMARY)
 
 ---
 

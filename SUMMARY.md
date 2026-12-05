@@ -1,6 +1,6 @@
 # Firmware Analysis Reports
 
-[← Back to README](https://github.com/stvhay/glinet-comet-reverse-gpl) · [GPL Compliance Analysis →](../GPL-COMPLIANCE-ANALYSIS)
+[← Back to README](https://github.com/stvhay/glinet-comet-reverse-gpl) · [GPL Compliance Analysis →](GPL-COMPLIANCE-ANALYSIS)
 
 ---
 
@@ -14,7 +14,7 @@ These reports document what we found by extracting and analyzing the GL.iNet Com
 | Component | Version | License | Details |
 |-----------|---------|---------|---------|
 | Linux Kernel | 4.19.111 | GPL-2.0 | [kernel-version.md](kernel-version) | <!-- cite: results/rootfs.toml#kernel_version -->
-| U-Boot | 2017.09 | GPL-2.0+ | [uboot-version.md](uboot-version) |
+| U-Boot | 2017.09 | GPL-2.0+ | [uboot-version.md](uboot-version) | <!-- cite: results/uboot.toml#version -->
 | BusyBox | 1.27.2 | GPL-2.0 | [gpl-binaries.md](gpl-binaries) | <!-- cite: results/rootfs.toml#busybox_version -->
 
 ## License Analysis
@@ -47,10 +47,12 @@ These reports document what we found by extracting and analyzing the GL.iNet Com
 - [SDK Assembly & Build Reconstruction](sdk-assembly) — Public SDK repos, reconstructed defconfigs, and remaining source gaps
 - [RKFW & Custom Firmware Feasibility](custom-firmware-feasibility) — RKFW/RKAF container format, GPT layout, MD5 verification, and flashing feasibility
 - [Hardware Interfaces & Capture Procedures](hardware-interfaces) — UART boot capture (`picocom`), `rkdeveloptool`, and `sigrok-cli` procedures
+- [Clean-Room DIY Reconstruction](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/diy/README.md) — Clean-room kernel driver specs (`gl_hw_info`, `lt6911c`), `uStreamer` spec, and DTSI parity overlay
 
 ## Firmware Structure
 
 - [Binwalk Scan](binwalk-scan) — Firmware layout and embedded files
+- [Extracted Files](extracted-files) — Extracted filesystem and binary inventory
 
 ## Reference Documentation
 

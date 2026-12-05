@@ -12,7 +12,7 @@ Automated compliance ledger and firmware release history for **GL.iNet Comet (GL
 | **Latest Ledger Date** | 2026-12-05[^1] |
 | **Days Since First Notification** | 360[^1] |
 | **Tracked Firmware Releases** | 11[^1] |
-| **Latest Firmware Release** | `v1.10.3[^2]` (2026-11-24 08:40:15[^2]) | <!-- cite: results/firmware_releases.toml#latest_version -->
+| **Latest Firmware Release** | v1.10.3[^2] (2026-11-24 08:40:15[^2]) | <!-- cite: results/firmware_releases.toml#latest_version -->
 | **Open GPL/LGPL Violations** | 2[^1] |
 | **Partial Compliance Items** | 3[^1] |
 | **Resolved Items** | 3[^1] |
@@ -73,5 +73,5 @@ uv run python3 scripts/render_template.py templates/wiki/Compliance-Timeline.md.
 
 ## Sources
 
-[^1]: [scripts/compliance_ledger.py](../scripts/compliance_ledger.py) - `uv run python3 scripts/compliance_ledger.py --sync-releases --write`
-[^2]: [scripts/monitor_releases.py](../scripts/monitor_releases.py) - `GET https://firmware-api.gl-inet.com/cloud-api/kvm?model=rm1`
+[^1]: [scripts/compliance_ledger.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/compliance_ledger.py) - `uv run python3 scripts/compliance_ledger.py --sync-releases --write`
+[^2]: [scripts/monitor_releases.py](https://github.com/stvhay/glinet-comet-reverse-gpl/blob/main/scripts/monitor_releases.py) - `GET https://firmware-api.gl-inet.com/cloud-api/kvm?model=rm1`
