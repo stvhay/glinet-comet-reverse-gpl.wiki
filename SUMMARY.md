@@ -42,6 +42,12 @@ These reports document what we found by extracting and analyzing the GL.iNet Com
 - [Proprietary Blobs](proprietary-blobs) — Rockchip closed-source libraries
 - [Flashing Methods](flashing-methods) — How to flash custom firmware
 
+## Build Reproduction & Hardware Tooling
+
+- [SDK Assembly & Build Reconstruction](sdk-assembly) — Public SDK repos, reconstructed defconfigs, and remaining source gaps
+- [RKFW & Custom Firmware Feasibility](custom-firmware-feasibility) — RKFW/RKAF container format, GPT layout, MD5 verification, and flashing feasibility
+- [Hardware Interfaces & Capture Procedures](hardware-interfaces) — UART boot capture (`picocom`), `rkdeveloptool`, and `sigrok-cli` procedures
+
 ## Firmware Structure
 
 - [Binwalk Scan](binwalk-scan) — Firmware layout and embedded files
