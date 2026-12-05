@@ -36,6 +36,9 @@ These reports document what we found by extracting and analyzing the GL.iNet Com
 - [Boot Process](boot-process) — Boot chain, partitions, FIT images
 - [Device Trees](device-trees) — Hardware configuration from DTBs
 - [Network Services](network-services) — Running services and attack surface
+- [Web API & Authentication](web-api) — KVMD HTTP/WebSocket endpoints, nginx auth, GL.iNet extensions
+- [USB HID Gadget](usb-hid-gadget) — OTG configfs, HID report descriptors, keymaps
+- [ATX Power Control](atx-power-control) — USB CDC-ACM ATX MCU protocol and Fingerbot dongle
 - [Proprietary Blobs](proprietary-blobs) — Rockchip closed-source libraries
 - [Flashing Methods](flashing-methods) — How to flash custom firmware
 
